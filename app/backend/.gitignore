@@ -1,0 +1,5 @@
+.venv/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+src/*.egg-info/

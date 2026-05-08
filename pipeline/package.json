@@ -1,0 +1,17 @@
+{
+  "name": "tj-house-data-pipeline-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture:manual-official-detail": "node scripts/manual_official_detail_capture.mjs",
+    "capture:baidu-project-page": "node scripts/baidu_project_page_capture.mjs",
+    "probe:baidu-boundary-cdp": "node scripts/baidu_boundary_cdp_probe.mjs",
+    "probe:baidu-building-points-cdp": "node scripts/probe_baidu_building_points_cdp.mjs",
+    "probe:amap-boundary-cdp": "node scripts/amap_boundary_cdp_probe.mjs",
+    "build:project-boundary-reference": "python3 scripts/build_project_boundary_reference.py",
+    "test:node": "node --test tests_node/*.test.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0"
+  }
+}

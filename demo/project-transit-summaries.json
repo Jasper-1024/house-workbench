@@ -1,0 +1,19 @@
+[
+  {
+    "project_id": "demo-aurora-commons",
+    "metro_station_name": "示例线·中央站",
+    "metro_walking_distance_meters": 320,
+    "metro_commute_targets": [
+      {
+        "target_code": "core-a",
+        "target_label": "目标 A",
+        "commute_minutes": 18
+      },
+      {
+        "target_code": "core-b",
+        "target_label": "目标 B",
+        "commute_minutes": 26
+      }
+    ]
+  }
+]

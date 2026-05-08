@@ -1,0 +1,160 @@
+[
+  {
+    "project_id": "demo-aurora-commons",
+    "display_name": "示例住区 A",
+    "fang_alias": "晨光里,晨景苑",
+    "district": "示例片区 A",
+    "address": "演示大道 1 号",
+    "sale_status": "在售",
+    "house_type_text": "三居 / 四居",
+    "price_unit_yuan_per_sqm": 26800.0,
+    "price_total_text": "245-360万元/套",
+    "finish_year": 2028,
+    "longitude": 105.0042,
+    "latitude": 35.1023,
+    "longitude_wgs84": 105.0042,
+    "latitude_wgs84": 35.1023,
+    "longitude_gcj02": 105.0106,
+    "latitude_gcj02": 35.1041,
+    "coordinate_system": "wgs84",
+    "coordinate_status": "synthetic_demo",
+    "coordinate_source": "public_demo",
+    "official_developer_names": ["示例开发主体 A"],
+    "official_project_names": ["示例住区 A 1#"],
+    "official_permit_numbers": ["DEMO-2028-A1"],
+    "official_usage_types": ["住宅"],
+    "media": {
+      "floorplans": [
+        {
+          "sort_order": 0,
+          "layout_name": "建面 98㎡",
+          "layout_structure": "3室2厅2卫",
+          "layout_area_sqm": 98.0,
+          "source_hxid": "demo-hx-a1",
+          "entry_area_text": "84.0㎡",
+          "total_area_text": "98.0㎡",
+          "layout_tags": ["南北通透", "餐客一体"],
+          "media_file_name": "layout-a.svg",
+          "media_relative_path": "demo/floorplans/demo-aurora-commons/layout-a.svg",
+          "media_url": "/media/demo/floorplans/demo-aurora-commons/layout-a.svg",
+          "source_artifact_path": "demo/media/demo-aurora-commons/layout-a.svg",
+          "detail_media_file_name": "review-a.svg",
+          "detail_media_relative_path": "demo/floorplans/demo-aurora-commons/review-a.svg",
+          "detail_media_url": "/media/demo/floorplans/demo-aurora-commons/review-a.svg",
+          "detail_source_artifact_path": "demo/media/demo-aurora-commons/review-a.svg",
+          "building_distribution_text": "1#",
+          "building_distribution": ["1#"],
+          "price_total_effective_text": "262万元/套",
+          "price_total_effective_min_wan": 262.0,
+          "price_total_effective_source": "public_demo",
+          "image_items": [
+            {
+              "kind": "review",
+              "label": "评测图",
+              "sort_order": 0,
+              "media_file_name": "review-a.svg",
+              "media_relative_path": "demo/floorplans/demo-aurora-commons/review-a.svg",
+              "media_url": "/media/demo/floorplans/demo-aurora-commons/review-a.svg",
+              "source_artifact_path": "demo/media/demo-aurora-commons/review-a.svg"
+            },
+            {
+              "kind": "layout",
+              "label": "户型图",
+              "sort_order": 1,
+              "media_file_name": "layout-a.svg",
+              "media_relative_path": "demo/floorplans/demo-aurora-commons/layout-a.svg",
+              "media_url": "/media/demo/floorplans/demo-aurora-commons/layout-a.svg",
+              "source_artifact_path": "demo/media/demo-aurora-commons/layout-a.svg"
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "sort_order": 0,
+          "category_name": "示意图",
+          "title": "主视角",
+          "media_file_name": "photo-a.svg",
+          "media_relative_path": "demo/photos/demo-aurora-commons/photo-a.svg",
+          "media_url": "/media/demo/photos/demo-aurora-commons/photo-a.svg",
+          "source_artifact_path": "demo/media/demo-aurora-commons/photo-a.svg"
+        }
+      ]
+    },
+    "fang_data": {
+      "room_preview": {
+        "summary": {
+          "preview_status": "success",
+          "preview_current_building_title": "示例住区 A 1#",
+          "project_total_rooms": 24,
+          "preview_room_count": 2,
+          "preview_status_counts": {
+            "未售": 1,
+            "已售": 1
+          },
+          "preview_first_room_number": "1201"
+        },
+        "sample_preview": {
+          "current_building_title": "示例住区 A 1#",
+          "current_building_summary_text": "1个单元 24户 共12层",
+          "floor_labels": ["12层", "11层"],
+          "unit_columns": ["1单元", "1单元"],
+          "room_count": 2,
+          "status_counts": {
+            "未售": 1,
+            "已售": 1
+          },
+          "room_cells": [
+            {
+              "floor_label": "12层",
+              "column_index": 0,
+              "unit_name": "1单元",
+              "sale_status": "未售",
+              "room_number": "1201",
+              "area_text": "98㎡",
+              "area_sqm": 98.0,
+              "price_text": "26800",
+              "unit_price_yuan_per_sqm": 26800.0
+            },
+            {
+              "floor_label": "11层",
+              "column_index": 0,
+              "unit_name": "1单元",
+              "sale_status": "已售",
+              "room_number": "1101",
+              "area_text": "98㎡",
+              "area_sqm": 98.0,
+              "price_text": "27100",
+              "unit_price_yuan_per_sqm": 27100.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "project_id": "demo-cascade-yard",
+    "display_name": "示例住区 B",
+    "fang_alias": "云阶里,山景庭",
+    "district": "示例片区 B",
+    "address": "演示大道 8 号",
+    "sale_status": "待售",
+    "house_type_text": "两居 / 三居",
+    "price_unit_yuan_per_sqm": 21900.0,
+    "price_total_text": "188-280万元/套",
+    "finish_year": 2029,
+    "longitude": 105.0274,
+    "latitude": 35.1188,
+    "longitude_wgs84": 105.0274,
+    "latitude_wgs84": 35.1188,
+    "longitude_gcj02": 105.0337,
+    "latitude_gcj02": 35.1206,
+    "coordinate_system": "wgs84",
+    "coordinate_status": "synthetic_demo",
+    "coordinate_source": "public_demo",
+    "official_developer_names": ["示例开发主体 B"],
+    "official_project_names": ["示例住区 B 2#"],
+    "official_permit_numbers": ["DEMO-2029-B2"],
+    "official_usage_types": ["住宅"]
+  }
+]

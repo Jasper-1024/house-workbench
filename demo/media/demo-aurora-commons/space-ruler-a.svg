@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+  <rect width="960" height="720" fill="#fcfbf7"/>
+  <rect x="110" y="100" width="740" height="500" rx="24" fill="#ffffff" stroke="#2d4a3a" stroke-width="8"/>
+  <line x1="220" y1="160" x2="220" y2="560" stroke="#2d4a3a" stroke-width="6"/>
+  <line x1="220" y1="160" x2="760" y2="160" stroke="#2d4a3a" stroke-width="6"/>
+  <line x1="220" y1="360" x2="760" y2="360" stroke="#2d4a3a" stroke-width="6"/>
+  <line x1="500" y1="160" x2="500" y2="560" stroke="#2d4a3a" stroke-width="6"/>
+  <line x1="760" y1="160" x2="760" y2="560" stroke="#2d4a3a" stroke-width="6"/>
+  <text x="490" y="92" font-size="40" text-anchor="middle" fill="#203126">空间尺寸图</text>
+  <text x="490" y="235" font-size="34" text-anchor="middle" fill="#203126">客餐厅 6.4m × 4.1m</text>
+  <text x="360" y="470" font-size="30" text-anchor="middle" fill="#203126">卧室 3.5m × 3.2m</text>
+  <text x="630" y="470" font-size="30" text-anchor="middle" fill="#203126">卧室 3.2m × 3.0m</text>
+  <text x="490" y="645" font-size="24" text-anchor="middle" fill="#526068">Synthetic public demo overlay</text>
+</svg>

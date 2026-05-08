@@ -1,0 +1,60 @@
+[
+  {
+    "project_id": "demo-aurora-commons",
+    "query": "晨光里",
+    "query_source": "alias",
+    "source_api": "public_demo_seed",
+    "amap_id": "DEMO-A-POINT-1",
+    "title": "示例住区 A",
+    "category_text": "商务住宅;住宅区;住宅小区",
+    "address": "演示大道 1 号",
+    "district_text": "示例片区 A",
+    "longitude_gcj02": 105.0106,
+    "latitude_gcj02": 35.1041,
+    "longitude_wgs84": 105.0042,
+    "latitude_wgs84": 35.1023,
+    "drift_distance_meters": 0.0,
+    "classification": "accepted_demo_seed",
+    "is_sales_center": false,
+    "is_auxiliary_poi": false,
+    "is_residential_candidate": true,
+    "query_matches_title": false,
+    "source_run_id": "public-demo-seed",
+    "source_artifact_path": "demo/project-point-candidates.json",
+    "raw_item": {
+      "id": "DEMO-A-POINT-1",
+      "name": "示例住区 A",
+      "type": "商务住宅;住宅区;住宅小区",
+      "location": "105.0106,35.1041"
+    }
+  },
+  {
+    "project_id": "demo-cascade-yard",
+    "query": "云阶里",
+    "query_source": "alias",
+    "source_api": "public_demo_seed",
+    "amap_id": "DEMO-B-POINT-1",
+    "title": "示例住区 B",
+    "category_text": "商务住宅;住宅区;住宅小区",
+    "address": "演示大道 8 号",
+    "district_text": "示例片区 B",
+    "longitude_gcj02": 105.0337,
+    "latitude_gcj02": 35.1206,
+    "longitude_wgs84": 105.0274,
+    "latitude_wgs84": 35.1188,
+    "drift_distance_meters": 0.0,
+    "classification": "accepted_demo_seed",
+    "is_sales_center": false,
+    "is_auxiliary_poi": false,
+    "is_residential_candidate": true,
+    "query_matches_title": false,
+    "source_run_id": "public-demo-seed",
+    "source_artifact_path": "demo/project-point-candidates.json",
+    "raw_item": {
+      "id": "DEMO-B-POINT-1",
+      "name": "示例住区 B",
+      "type": "商务住宅;住宅区;住宅小区",
+      "location": "105.0337,35.1206"
+    }
+  }
+]

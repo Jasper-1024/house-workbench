@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Python virtual environments
+.venv/
+.venv*/
+pipeline/artifacts/
+pipeline/.vendor/
+pipeline/node_modules/
+app/frontend/node_modules/
+app/frontend/dist/
+app/.env
+/.local/
+app/.local/
+app/frontend/.env.local
+/tj-house-runtime/
+app/backend/.venv/
+app/backend/.venv*/

@@ -1,0 +1,60 @@
+[
+  {
+    "project_id": "demo-aurora-commons",
+    "buildings": [
+      {
+        "building_id": "demo-aurora-commons:building:1",
+        "building_name": "1#",
+        "dongid": "demo-dong-1",
+        "sales_status_url": "https://m.example.test/xf/houseprice/demo-aurora-commons/1",
+        "sort_order": 0,
+        "point_longitude_gcj02": 105.0108,
+        "point_latitude_gcj02": 35.1040,
+        "point_source": "public_demo"
+      }
+    ],
+    "sales_runs": [
+      {
+        "sales_run_id": "demo-aurora-commons:sales-run:20260428",
+        "source_name": "public_demo_houseprice",
+        "capture_time": "2026-04-28T08:00:00Z",
+        "source_artifact_path": "demo/project-building-sales.json",
+        "status": "success",
+        "buildings": [
+          {
+            "building_id": "demo-aurora-commons:building:1",
+            "building_name": "1#",
+            "dongid": "demo-dong-1",
+            "sales_status_url": "https://m.example.test/xf/houseprice/demo-aurora-commons/1",
+            "rooms": [
+              {
+                "room_label": "1#-1单元-12-1201",
+                "unit_no": "1单元",
+                "floor_no": "12",
+                "room_no": "1201",
+                "status_code": "unsold",
+                "status_color": "#33CC00",
+                "building_area_text": "98㎡",
+                "building_area_sqm": 98.0,
+                "source_hxid": "demo-hx-a1",
+                "room_detail_url": "https://m.example.test/xf/room/demo-aurora-commons/1201"
+              },
+              {
+                "room_label": "1#-1单元-11-1101",
+                "unit_no": "1单元",
+                "floor_no": "11",
+                "room_no": "1101",
+                "status_code": "sold",
+                "status_color": "#FF0000",
+                "building_area_text": "98㎡",
+                "building_area_sqm": 98.0,
+                "source_hxid": "demo-hx-a1",
+                "room_detail_url": "https://m.example.test/xf/room/demo-aurora-commons/1101"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

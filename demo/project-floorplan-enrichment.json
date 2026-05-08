@@ -1,0 +1,40 @@
+[
+  {
+    "project_id": "demo-aurora-commons",
+    "floorplans": [
+      {
+        "source_hxid": "demo-hx-a1",
+        "layout_area_sqm": 98.0,
+        "orientation_text": "南北",
+        "entry_area_text": "84.0㎡",
+        "total_area_text": "98.0㎡",
+        "mobile_detail_url": "https://m.example.test/xf/demo-aurora-commons/floorplan-a1",
+        "mobile_detail_source_artifact_path": "demo/project-floorplan-enrichment.json",
+        "metrics": [
+          {
+            "group_key": "space",
+            "metric_key": "living_room_width",
+            "label": "客厅开间",
+            "value_text": "3.7米",
+            "sort_order": 0,
+            "source_artifact_path": "demo/project-floorplan-enrichment.json",
+            "extra": {
+              "unit": "m"
+            }
+          }
+        ],
+        "image_items": [
+          {
+            "kind": "space_ruler",
+            "label": "空间尺寸图",
+            "sort_order": 2,
+            "media_file_name": "space-ruler-a.svg",
+            "media_relative_path": "demo/floorplans/demo-aurora-commons/space-ruler-a.svg",
+            "media_url": "/media/demo/floorplans/demo-aurora-commons/space-ruler-a.svg",
+            "source_artifact_path": "demo/media/demo-aurora-commons/space-ruler-a.svg"
+          }
+        ]
+      }
+    ]
+  }
+]

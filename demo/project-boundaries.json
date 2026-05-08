@@ -1,0 +1,94 @@
+[
+  {
+    "project_id": "demo-aurora-commons",
+    "boundary_type": "project_polygon",
+    "source": "public_demo",
+    "source_detail": "synthetic_seed",
+    "confidence": "high",
+    "captured_at": "2026-04-28",
+    "source_artifact_path": "demo/project-boundaries.json",
+    "notes": ["synthetic-demo"],
+    "geometry_gcj02": {
+      "coordinate_system": "gcj02",
+      "point_count": 5,
+      "closed": true,
+      "bbox": {
+        "min_lng": 105.0096,
+        "max_lng": 105.0118,
+        "min_lat": 35.1031,
+        "max_lat": 35.1050
+      },
+      "points": [
+        {"lng": 105.0096, "lat": 35.1031},
+        {"lng": 105.0118, "lat": 35.1031},
+        {"lng": 105.0118, "lat": 35.1050},
+        {"lng": 105.0096, "lat": 35.1050},
+        {"lng": 105.0096, "lat": 35.1031}
+      ]
+    },
+    "geometry_wgs84": {
+      "coordinate_system": "wgs84",
+      "point_count": 5,
+      "closed": true,
+      "bbox": {
+        "min_lng": 105.0032,
+        "max_lng": 105.0054,
+        "min_lat": 35.1013,
+        "max_lat": 35.1032
+      },
+      "points": [
+        {"lng": 105.0032, "lat": 35.1013},
+        {"lng": 105.0054, "lat": 35.1013},
+        {"lng": 105.0054, "lat": 35.1032},
+        {"lng": 105.0032, "lat": 35.1032},
+        {"lng": 105.0032, "lat": 35.1013}
+      ]
+    }
+  },
+  {
+    "project_id": "demo-cascade-yard",
+    "boundary_type": "project_polygon",
+    "source": "public_demo",
+    "source_detail": "synthetic_seed",
+    "confidence": "high",
+    "captured_at": "2026-04-28",
+    "source_artifact_path": "demo/project-boundaries.json",
+    "notes": ["synthetic-demo"],
+    "geometry_gcj02": {
+      "coordinate_system": "gcj02",
+      "point_count": 5,
+      "closed": true,
+      "bbox": {
+        "min_lng": 105.0328,
+        "max_lng": 105.0348,
+        "min_lat": 35.1197,
+        "max_lat": 35.1214
+      },
+      "points": [
+        {"lng": 105.0328, "lat": 35.1197},
+        {"lng": 105.0348, "lat": 35.1197},
+        {"lng": 105.0348, "lat": 35.1214},
+        {"lng": 105.0328, "lat": 35.1214},
+        {"lng": 105.0328, "lat": 35.1197}
+      ]
+    },
+    "geometry_wgs84": {
+      "coordinate_system": "wgs84",
+      "point_count": 5,
+      "closed": true,
+      "bbox": {
+        "min_lng": 105.0265,
+        "max_lng": 105.0285,
+        "min_lat": 35.1179,
+        "max_lat": 35.1196
+      },
+      "points": [
+        {"lng": 105.0265, "lat": 35.1179},
+        {"lng": 105.0285, "lat": 35.1179},
+        {"lng": 105.0285, "lat": 35.1196},
+        {"lng": 105.0265, "lat": 35.1196},
+        {"lng": 105.0265, "lat": 35.1179}
+      ]
+    }
+  }
+]

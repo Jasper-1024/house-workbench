@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+  <rect width="960" height="720" fill="#18354a"/>
+  <rect x="72" y="72" width="816" height="576" rx="32" fill="#f8f7f2"/>
+  <text x="120" y="150" font-size="56" fill="#18354a">示例户型评测</text>
+  <text x="120" y="232" font-size="30" fill="#34556d">南北通透 / 餐客一体 / 动静分区清晰</text>
+  <line x1="120" y1="280" x2="840" y2="280" stroke="#d2d6cf" stroke-width="4"/>
+  <rect x="120" y="330" width="220" height="190" rx="18" fill="#dbe8d1"/>
+  <rect x="372" y="330" width="220" height="190" rx="18" fill="#f2dcc5"/>
+  <rect x="624" y="330" width="220" height="190" rx="18" fill="#d4e3f0"/>
+  <text x="230" y="390" font-size="28" text-anchor="middle" fill="#203126">优点</text>
+  <text x="230" y="440" font-size="22" text-anchor="middle" fill="#203126">客厅面宽舒展</text>
+  <text x="230" y="475" font-size="22" text-anchor="middle" fill="#203126">卧室尺度均衡</text>
+  <text x="482" y="390" font-size="28" text-anchor="middle" fill="#203126">提醒</text>
+  <text x="482" y="440" font-size="22" text-anchor="middle" fill="#203126">厨房采光依赖次窗</text>
+  <text x="482" y="475" font-size="22" text-anchor="middle" fill="#203126">玄关储物需补强</text>
+  <text x="734" y="390" font-size="28" text-anchor="middle" fill="#203126">建议</text>
+  <text x="734" y="440" font-size="22" text-anchor="middle" fill="#203126">预留餐边柜位</text>
+  <text x="734" y="475" font-size="22" text-anchor="middle" fill="#203126">阳台收纳一体化</text>
+  <text x="480" y="594" font-size="24" text-anchor="middle" fill="#526068">Public demo synthetic review graphic</text>
+</svg>

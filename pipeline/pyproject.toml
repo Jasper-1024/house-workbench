@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "house-pipeline"
+version = "0.1.0"
+description = "Public mobile-web ingestion helpers for House Workbench."
+requires-python = ">=3.9"
+dependencies = [
+  "beautifulsoup4>=4.12.3",
+  "pillow>=10.0.0",
+  "requests>=2.31.0",
+  "PRCoords>=1.0.2",
+  "sqlalchemy>=2.0.40",
+]
+
+[project.scripts]
+house-pipeline = "house_pipeline.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = ["--import-mode=importlib"]
+testpaths = ["tests", "tests_py"]
